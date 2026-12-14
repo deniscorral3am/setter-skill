@@ -42,8 +42,8 @@ Nunca inventes cifras, casos, plazos ni descuentos.
 ## 5. Seguimientos (si deja de contestar)
 | Cuándo | Mensaje | Qué aporta |
 |---|---|---|
-| 15 min | | |
-| 4 h | | |
+| 30 min | | |
+| 2 h | | |
 | 24 h | | |
 | 3 días | | (plantilla aprobada si la ventana de 24 h se cerró) |
 | 7 días | | |

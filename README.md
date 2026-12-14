@@ -9,10 +9,12 @@ Hecha por [Denis Corral · Setty](https://setty.es).
 
 1. **Mide** tu tiempo de respuesta real con tus chats de WhatsApp exportados o un CSV de tu CRM: mediana, % respondido en
    menos de 60 s, % que se queda sin respuesta.
-2. **Te hace 5 preguntas** sobre tu oferta, por dónde te entran los leads, cómo cualificas, tu tono y tus casos reales.
-3. **Escribe el kit del setter**: prompt listo para pegar en tu agente (n8n, ManyChat, GPT…), primer mensaje por canal,
-   cualificación, objeciones, seguimientos y paso a llamada o a humano.
-4. **Lo prueba** con 3 conversaciones simuladas (lead caliente, lead que duda por el precio, lead que no encaja) y corrige
+2. **Saca tu voz** de tus propios chats (cómo saludas, tus frases, cómo respondes al precio) para que el setter escriba
+   como tú y no como un bot.
+3. **Te hace 5 preguntas** sobre tu oferta, por dónde te entran los leads, cómo cualificas, tu tono y tus casos reales.
+4. **Escribe el kit del setter**: prompt listo para pegar en tu agente (n8n, ManyChat, GPT…), primer mensaje por canal,
+   cualificación, objeciones, seguimientos (a la media hora, a las 2 h, al día siguiente…) y paso a llamada o a humano.
+5. **Lo prueba** con 3 conversaciones simuladas (lead caliente, lead que duda por el precio, lead que no encaja) y corrige
    el prompt hasta que salen limpias.
 
 ## Qué necesitas
